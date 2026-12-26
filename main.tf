@@ -21,6 +21,7 @@ resource "aws_s3_bucket" "demo_bucket" {
   }
 }
 
+
 resource "aws_s3_bucket_versioning" "demo_versioning" {
   bucket = aws_s3_bucket.demo_bucket.id
   versioning_configuration {
