@@ -55,3 +55,6 @@ resource "aws_s3_bucket_versioning" "demo_versioning" {
     status = "Enabled"
   }
 }
+resource "aws_s3_bucket" "agent_loop_test" {
+  bucket = "tfr-demo-nithish-agent-test-2026"
+}
