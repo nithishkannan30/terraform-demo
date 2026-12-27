@@ -46,3 +46,18 @@ resource "aws_s3_bucket_public_access_block" "demo_public_access" {
   ignore_public_acls      = true
   restrict_public_buckets = true
 }
+
+resource "aws_s3_bucket" "deploy_test" {
+  bucket = "tfr-demo-nithish-2026-test"
+
+  tags = {
+    Owner = "nithish"
+  }
+}
+
+resource "aws_s3_bucket_versioning" "deploy_test_versioning" {
+  bucket = aws_s3_bucket.deploy_test.id
+  versioning_configuration {
+    status = "Enabled"
+  }
+}
