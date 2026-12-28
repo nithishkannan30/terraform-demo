@@ -94,3 +94,5 @@ resource "aws_s3_bucket_public_access_block" "deploy_test_public_access" {
   ignore_public_acls      = true
   restrict_public_buckets = true
 }
+
+
