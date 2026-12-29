@@ -13,6 +13,7 @@ resource "aws_instance" "web" {
   root_block_device {
     encrypted = true
   }
+  
 
   tags = {
     Name  = "demo-web"
