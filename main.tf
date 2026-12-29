@@ -14,7 +14,6 @@ resource "aws_instance" "web" {
     encrypted = true
   }
   
-
   tags = {
     Name  = "demo-web"
     Owner = "nithish"
