@@ -1,0 +1,10 @@
+resource "null_resource" "pr_webhook_test" {
+  triggers = {
+    version   = "1.0.1"
+    timestamp = "2026-12-29"
+  }
+}
+
+output "test_status" {
+  value = "PR webhook trigger verification"
+}
